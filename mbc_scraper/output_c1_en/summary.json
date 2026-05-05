@@ -1,0 +1,62 @@
+{
+  "start_url": "https://mbc.uz/en/project/c1",
+  "pages_crawled": 1,
+  "page_types": {
+    "project_detail": 1
+  },
+  "phones": [
+    "+998 78 122 88 22"
+  ],
+  "emails": [],
+  "social_links": {
+    "facebook": [
+      "https://www.facebook.com/muradbuildings"
+    ],
+    "instagram": [
+      "https://www.instagram.com/murad_buildings"
+    ],
+    "telegram": [
+      "https://telegram.me/muradbuildings"
+    ],
+    "youtube": [
+      "https://www.youtube.com/@murad_buildings"
+    ]
+  },
+  "project_cards": [],
+  "project_details": [
+    {
+      "name": "C1",
+      "url": "https://mbc.uz/en/project/c1",
+      "status": "Ongoing Sales",
+      "guarantee": "",
+      "description": "\"C1 is a unique residential complex in the heart of Tashkent that embodies modern comfort and New York-style architecture. This project is a symbol of prestige and refinement, combining exquisite design with high living standards. The complex's façade, crafted with exceptional attention to detail, reflects respectability and elegance, emphasizing the status and taste of its residents. Every element of the architecture, from the sleek lines to the quality materials, has been carefully considered to create a distinctive atmosphere and the unique character of C1.",
+      "address": "38A Oybek Street, Mirabad District, Tashkent, Avalon Business Center, 1st Floor",
+      "phones": [
+        "+998 78 122 88 22"
+      ],
+      "emails": [],
+      "working_hours": "Mon–Sat: 09:00 AM – 7:00 PM Sun: 10:00 AM – 7:00 PM",
+      "section_titles": [
+        "ABOUT THE PROJECT",
+        "INFRASTRUCTURE",
+        "WANT TO LEARN MORE?",
+        "ARCHITECTURE",
+        "INTERIOR SPACE",
+        "Apartment selection",
+        "ELEGANT LOBBY",
+        "See our other projects as well"
+      ],
+      "stats": {
+        "blocks": "1",
+        "apartments": "252",
+        "phases": "1",
+        "project_area": "4 300 m², project area"
+      },
+      "highlights": []
+    }
+  ],
+  "errors": [],
+  "urls": [
+    "https://mbc.uz/en/project/c1"
+  ]
+}

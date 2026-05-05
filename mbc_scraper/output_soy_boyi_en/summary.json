@@ -1,0 +1,67 @@
+{
+  "start_url": "https://mbc.uz/en/project/soy-boyi",
+  "pages_crawled": 1,
+  "page_types": {
+    "project_detail": 1
+  },
+  "phones": [
+    "+998 78 122 88 22"
+  ],
+  "emails": [],
+  "social_links": {
+    "facebook": [
+      "https://www.facebook.com/muradbuildings"
+    ],
+    "instagram": [
+      "https://www.instagram.com/murad_buildings"
+    ],
+    "telegram": [
+      "https://telegram.me/muradbuildings"
+    ],
+    "youtube": [
+      "https://www.youtube.com/@murad_buildings"
+    ]
+  },
+  "project_cards": [],
+  "project_details": [
+    {
+      "name": "SOY BO'YI",
+      "url": "https://mbc.uz/en/project/soy-boyi",
+      "status": "Ongoing Sales",
+      "guarantee": "Apartments are insured for 10 years",
+      "description": "The riverfront lifestyle is embodied in our new residential complex, featuring its own promenade and landscaped territory.",
+      "address": "3A Yusuf Sakkaki Avenue, Uchtepa District, Tashkent",
+      "phones": [
+        "+998 78 122 88 22"
+      ],
+      "emails": [],
+      "working_hours": "Mon–Sat: 09:00 AM – 7:00 PM Sun: 10:00 AM – 7:00 PM",
+      "section_titles": [
+        "ABOUT THE PROJECT",
+        "INFRASTRUCTURE",
+        "WANT TO LEARN MORE?",
+        "ARCHITECTURE",
+        "INTERIOR SPACE",
+        "Apartment selection",
+        "ELEGANT LOBBY",
+        "See our other projects as well"
+      ],
+      "stats": {
+        "blocks": "14",
+        "apartments": "1 249",
+        "phases": "4",
+        "project_area": "43 321 m², project area"
+      },
+      "highlights": [
+        "Unique architecture Anyone ready for cutting-edge architectural solutions will truly appreciate the panoramic features and bold color palette that challenge conventions and the ordinary. SOY BO'YI residential complex will significantly redefine the character of the district, reflecting the city's dynamic transformation through its innovative façade.",
+        "Facade materials The building facades are clad in high-quality European composite panels, while the ground floors are finished with porcelain stoneware. Together, these materials create a refined exterior that harmoniously combines natural beauty with modern technology.",
+        "Reinforced concrete frame The building's structure is based on a reinforced concrete frame, enabling advanced architectural solutions and ensuring an exceptionally high level of seismic safety.",
+        "2 safe and high-speed elevators"
+      ]
+    }
+  ],
+  "errors": [],
+  "urls": [
+    "https://mbc.uz/en/project/soy-boyi"
+  ]
+}

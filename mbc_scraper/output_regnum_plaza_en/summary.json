@@ -1,0 +1,62 @@
+{
+  "start_url": "https://mbc.uz/en/project/regnum-plaza",
+  "pages_crawled": 1,
+  "page_types": {
+    "project_detail": 1
+  },
+  "phones": [
+    "+998 78 122 88 22"
+  ],
+  "emails": [],
+  "social_links": {
+    "facebook": [
+      "https://www.facebook.com/muradbuildings"
+    ],
+    "instagram": [
+      "https://www.instagram.com/murad_buildings"
+    ],
+    "telegram": [
+      "https://telegram.me/muradbuildings"
+    ],
+    "youtube": [
+      "https://www.youtube.com/@murad_buildings"
+    ]
+  },
+  "project_cards": [],
+  "project_details": [
+    {
+      "name": "REGNUM PLAZA",
+      "url": "https://mbc.uz/en/project/regnum-plaza",
+      "status": "Ongoing Sales",
+      "guarantee": "Apartments are insured for 10 years",
+      "description": "In the central part of Tashkent, we have created a conceptual living space that harmoniously combines modern ideas of ultimate comfort.",
+      "address": "Tashkent city, Mirabad Dis, Oybek38A st.",
+      "phones": [
+        "+998 78 122 88 22"
+      ],
+      "emails": [],
+      "working_hours": "Mon–Sat: 09:00 AM – 7:00 PM Sun: 10:00 AM – 7:00 PM",
+      "section_titles": [
+        "ABOUT THE PROJECT",
+        "INFRASTRUCTURE",
+        "WANT TO LEARN MORE?",
+        "ARCHITECTURE",
+        "INTERIOR SPACE",
+        "Apartment selection",
+        "ELEGANT LOBBY",
+        "See our other projects as well"
+      ],
+      "stats": {
+        "blocks": "11",
+        "apartments": "776",
+        "phases": "3",
+        "project_area": "30 000 m², project area"
+      },
+      "highlights": []
+    }
+  ],
+  "errors": [],
+  "urls": [
+    "https://mbc.uz/en/project/regnum-plaza"
+  ]
+}

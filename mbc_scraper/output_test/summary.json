@@ -1,0 +1,131 @@
+{
+  "start_url": "https://mbc.uz/uz",
+  "pages_crawled": 8,
+  "page_types": {
+    "home": 1,
+    "projects_index": 1,
+    "about": 1,
+    "news_index": 1,
+    "appeal": 1,
+    "other": 2,
+    "subdomain_page": 1
+  },
+  "phones": [
+    "+998 78 122 88 22",
+    "+998 90 064 08 80"
+  ],
+  "emails": [
+    "pr@mbc.uz"
+  ],
+  "social_links": {
+    "facebook": [
+      "https://www.facebook.com/muradbuildings"
+    ],
+    "instagram": [
+      "https://www.instagram.com/murad_buildings"
+    ],
+    "telegram": [
+      "https://telegram.me/muradbuildings"
+    ],
+    "youtube": [
+      "https://www.youtube.com/@murad_buildings"
+    ]
+  },
+  "project_cards": [
+    {
+      "name": "SAADIYAT",
+      "category": "Biznes",
+      "address": "Toshkent shahri, Mirzo Ulug‘bek tumani, Katta Darxon va Oqqo’rg’on ko‘chalari chorrahasi.",
+      "handover": "IV kvartal 2027 (1-navbat)"
+    },
+    {
+      "name": "C1",
+      "category": "Premium",
+      "address": "Toshkent shahri, Yashnobod tumani, S. Azimov ko'chasi, 46A",
+      "handover": "I kvartal 2028"
+    },
+    {
+      "name": "REGNUM PLAZA",
+      "category": "Biznes",
+      "address": "Toshkent shahri, Mirzo Ulug'bek tumani, Sayram ko'chasi",
+      "handover": "I kvartal 2026 (1-navbat)"
+    },
+    {
+      "name": "SOY BO'YI",
+      "category": "Biznes",
+      "address": "Toshkent shahri, Uchtepa tumani, Yusuf Sakkaki shoh ko'chasi, 3A",
+      "handover": "I kvartal 2026 (1-navbat)"
+    },
+    {
+      "name": "NEST ONE",
+      "category": "Premium",
+      "address": "Toshkent shahri, Shayxontohur tumani, Islom Karimov ko'chasi 1A/1",
+      "handover": "Tayyor"
+    },
+    {
+      "name": "KISLOROD",
+      "category": "Premium",
+      "address": "Toshkent sh., Yakkasaroy tumani, Burijar ko‘chasi, 1",
+      "handover": "Tayyor"
+    },
+    {
+      "name": "DO'STLAR",
+      "category": "Biznes",
+      "address": "Toshkent sh.,Yunusobod tumani, C-5 kvartali",
+      "handover": "Tayor"
+    },
+    {
+      "name": "CAMBRIDGE RESIDENCE",
+      "category": "Biznes",
+      "address": "Toshkent sh., Olmazor tumani, MKAD va Shimoliy Olmazor ko'chalari kesishmasi.",
+      "handover": "Tayor"
+    },
+    {
+      "name": "MUFARRAH",
+      "category": "Biznes",
+      "address": "Toshkent sh., Yunusobod tumani, M-4 dahasi",
+      "handover": "Tayor"
+    },
+    {
+      "name": "GREEN CITY",
+      "category": "Biznes",
+      "address": "Toshkent sh., Chilonzor tumani, 6-kvartal",
+      "handover": "Tayor"
+    },
+    {
+      "name": "AMIR TEMUR",
+      "category": "Biznes",
+      "address": "Toshkent sh., Yunusobod tumani, Qashqar massivi",
+      "handover": "Tayor"
+    },
+    {
+      "name": "GULSAROY",
+      "category": "Biznes",
+      "address": "Toshkent sh., Olmazor tumani, Gulsaroy ko‘chasi, 1",
+      "handover": "Tayor"
+    },
+    {
+      "name": "MILLENIUM",
+      "category": "Biznes",
+      "address": "Toshkent sh., Yunusobod tumani, S-5",
+      "handover": "Tayor"
+    },
+    {
+      "name": "CENTRAL",
+      "category": "Biznes",
+      "address": "Toshkent sh., Chilonzor tumani, 5-kvartal, 42B-uy.",
+      "handover": "Tayor"
+    }
+  ],
+  "errors": [],
+  "urls": [
+    "https://mbc.uz/uz",
+    "https://mbc.uz/uz/projects",
+    "https://mbc.uz/uz/about",
+    "https://mbc.uz/uz/news",
+    "https://mbc.uz/uz/appeal",
+    "https://mbc.uz/uz/params",
+    "https://mbc.uz/uz/favourite",
+    "https://www.mbc.uz/uz/news/pervye-ziteli-zilogo-kompleksa-soy-boyi-uze-polucaiut-kliuci"
+  ]
+}
